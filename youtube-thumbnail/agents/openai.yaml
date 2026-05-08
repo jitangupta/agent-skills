@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Thumbnail"
+  short_description: "Personal thumbnail strategy and export checks"
+  default_prompt: "Use $youtube-thumbnail to create high-CTR, values-aligned thumbnail concepts for my next video."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Script Writing"
+  short_description: "Story-led scripts for Jitan's AI channel"
+  default_prompt: "Use $youtube-script-writing to write a story-led YouTube script from this video idea."
