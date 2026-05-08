@@ -19,6 +19,7 @@ Avoid:
 - "AI will replace engineers" fear bait
 - benchmark-war visuals without practical decision value
 - generic AI decoration
+- obvious AI-generated artifacts, especially warped text, malformed logos, waxy faces, and fake UI
 
 ## Promise Discipline
 
@@ -48,6 +49,19 @@ Avoid generic nouns:
 - secret
 
 Use "secret" only if there is a genuine hidden mechanism or underused pattern.
+
+## Component Discipline
+
+Preserve raw components for anything likely to need correction:
+- background
+- Jitan's face or shared photo
+- enhanced shared asset
+- screenshot or terminal panel
+- logo
+- text overlay
+- accent marks, arrows, and highlights
+
+Do not bake text, logos, or important UI into a generated background when those can be kept as separate clean layers.
 
 ## Hinglish Context
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion-Based Thumbnail"
+  short_description: "Editable Remotion Still thumbnail production"
+  default_prompt: "Use $remotion-based-thumbnail to build an editable Remotion Still thumbnail from my approved concept and raw assets."

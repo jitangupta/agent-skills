@@ -1,6 +1,6 @@
 ---
 name: youtube-thumbnail
-description: Create, critique, edit, export, and A/B test YouTube thumbnail concepts for Jitan Gupta's AI-at-work channel. Use when Codex is asked to design YouTube thumbnails, generate thumbnail prompts, improve CTR packaging, adapt a video title into thumbnail ideas, audit readability, create pattern-break variants, align thumbnail choices to Jitan's values, or prepare upload-ready JPG/PNG files for videos about Claude Code, Codex, Cowork, self-hosted models, local inference, OpenClaw, AI workflows, DevOps, platform engineering, cloud engineering, or responsible AI adoption.
+description: Generate, critique, edit, export, and A/B test YouTube thumbnails for Jitan Gupta's AI-at-work channel, with reusable raw components for backgrounds, enhanced user assets, text overlays, logos, faces, and UI elements. Use when Codex is asked to design YouTube thumbnails, create thumbnail prompts, improve CTR packaging, adapt a video title into thumbnail ideas, audit readability, build non-AI-looking thumbnails, preserve editable component files, create pattern-break variants, align thumbnail choices to Jitan's values, or prepare upload-ready JPG/PNG files for videos about Claude Code, Codex, Cowork, self-hosted models, local inference, OpenClaw, AI workflows, DevOps, platform engineering, cloud engineering, or responsible AI adoption.
 ---
 
 # YouTube Thumbnail
@@ -18,12 +18,13 @@ Read `references/jitan-channel-strategy.md` before making strategic thumbnail de
 For concept generation, also read:
 - `references/thumbnail-patterns.md`
 - `references/thumbnail-values.md`
+- `references/raw-component-workflow.md`
 
 For critique or final checks, also read:
 - `references/critique-checklist.md`
 - `references/youtube-specs.md`
 
-When creating or editing bitmap images, use the available image generation/editing workflow and treat this skill as the creative brief and QA layer.
+When creating or editing bitmap images, use the available image generation/editing workflow and treat this skill as the creative brief and QA layer. Prefer component-based production over one flattened AI-generated image.
 
 ## Workflow
 
@@ -51,11 +52,23 @@ When creating or editing bitmap images, use the available image generation/editi
 4. Pick or recommend the strongest direction.
    Favor the concept that is clearest at mobile size and most differentiated from generic AI thumbnails.
 
-5. Produce or edit the thumbnail.
+5. Produce or edit the thumbnail as components first.
    Build at the target format from `references/youtube-specs.md`.
    Keep one dominant focal point. Keep important text and faces away from the lower-right timestamp area.
+   Preserve reusable raw components whenever possible:
+   - background
+   - enhanced user-provided asset
+   - face or subject cutout
+   - logo/tool mark
+   - UI/terminal/code artifact
+   - text overlay
+   - shadows, glows, arrows, highlights, and accents
 
-6. Audit before delivery.
+6. Compose the final thumbnail from components.
+   Keep the final upload image flattened, but keep the source parts beside it.
+   Use `scripts/compose_from_manifest.py` when a manifest-based rebuild is useful and Pillow is available.
+
+7. Audit before delivery.
    Use `scripts/audit_thumbnail.py` when a local image exists.
    Use `scripts/make_contact_sheet.py` when comparing variants and Pillow is available.
    Always do a human thumbnail critique using `references/critique-checklist.md`.
@@ -77,6 +90,7 @@ Avoid:
 - benchmark-war visuals unless the video genuinely teaches an engineering decision
 - thumbnails that only say "X exists" without a useful work outcome
 - tiny terminal/code text that will disappear in mobile preview
+- baked-in AI text, malformed UI, waxy faces, over-smoothed skin, and synthetic-looking hands
 
 ## Pattern-Break Guidance
 
@@ -104,6 +118,13 @@ For image-generation prompts, write a production prompt with:
 - style constraints
 - negative constraints
 - small-preview readability requirement
+- component list to create or preserve separately
+
+For component-based thumbnail work, provide:
+- final flattened thumbnail path
+- component folder path
+- manifest path, if created
+- list of raw components and how each was used
 
 For final image work, provide:
 - final file path

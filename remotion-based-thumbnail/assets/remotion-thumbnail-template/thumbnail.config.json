@@ -1,0 +1,13 @@
+{
+  "headline": "CONTROL AI",
+  "subheadline": "One file. Better output.",
+  "background": "assets/background.png",
+  "face": "assets/face.png",
+  "logo": "assets/logo.png",
+  "terminal": "assets/terminal.png",
+  "accentColor": "#20D6A3",
+  "backgroundColor": "#101114",
+  "showFace": true,
+  "showLogo": true,
+  "showTerminal": true
+}

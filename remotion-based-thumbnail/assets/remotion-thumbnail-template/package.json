@@ -1,0 +1,18 @@
+{
+  "scripts": {
+    "studio": "remotion studio src/index.ts --props thumbnail.config.json",
+    "render:png": "remotion still src/index.ts Thumbnail out/final.png --props thumbnail.config.json",
+    "render:jpg": "remotion still src/index.ts Thumbnail out/final.jpg --props thumbnail.config.json --image-format jpeg --jpeg-quality 92"
+  },
+  "dependencies": {
+    "@remotion/cli": "latest",
+    "@remotion/renderer": "latest",
+    "remotion": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest"
+  }
+}
